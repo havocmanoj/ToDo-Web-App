@@ -1,0 +1,38 @@
+
+.todo-list{
+    font-family: 'Sansita', sans-serif;
+    text-align: center;
+    margin-top: 100px;
+    max-width: 600px;
+}
+h1{
+    font-size: 4rem;
+}
+input[type="text"]{
+    padding: 10px;
+    width: 420px;
+    font-size: 1.2rem;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+    margin-right: 10px;
+}
+ol{
+    padding: 2px;
+}
+li{
+    list-style-type: decimal;
+    font-size: 1.5rem;
+    margin: 15px 0;
+    padding: 15px;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    color: #ddd;
+    display: flex;
+    align-items: center;
+}
+.text{
+    flex: 1;
+}
+.btn{
+    margin-left: 10px;
+}
